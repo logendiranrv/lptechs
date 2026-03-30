@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+  <div class="left">
+    <div class="overlay">
+      <h1>Welcome </h1>
+      <p>LP TECHNOLOGIES</p>
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="form active" id="loginForm">
+      <h2>Login</h2>
+      <input type="email" id="loginEmail" placeholder="Email">
+      <input type="password" id="loginPassword" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p>Don't have an account? <span onclick="showSignup()">Sign Up</span></p>
+    </div>
+
+    <div class="form" id="signupForm">
+      <h2>Create Account</h2>
+      <input type="text" placeholder="Full Name">
+      <input type="email" id="signupEmail" placeholder="Email">
+      <input type="password" id="signupPassword" placeholder="Password">
+      <button onclick="signup()">Sign Up</button>
+      <p>Already have an account? <span onclick="showLogin()">Login</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="dashboard" id="dashboard">
+  <aside class="sidebar">
+    <h2>MyApp</h2>
+    <ul>
+      <li>Dashboard</li>
+      <li>contact us</li>
+      <li>Projects</li>
+      <li>Settings</li>
+    </ul>
+    <button onclick="logout()">Logout</button>
+  </aside>
+
+  <main class="content">
+    <h1>Dashboard</h1>
+    <div class="cards">
+      <div class="card">Users<br><strong>120</strong></div>
+      <div class="card">Sales<br><strong>RS.53000</strong></div>
+      <div class="card">Orders<br><strong>75</strong></div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
